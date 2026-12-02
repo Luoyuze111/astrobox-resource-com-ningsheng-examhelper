@@ -1,0 +1,97 @@
+{
+  "item": {
+    "id": "com.ningsheng.examhelper",
+    "restype": "quick_app",
+    "name": "学习Box·九年级浙教版",
+    "description": "考试辅助神器是一款面向九年级学生的手表应用，用来应对月考复习。语文收录九年级必背古诗文 23 篇全文和 20 篇作文范文；英语覆盖 2026 人教版九年级上册 Unit 1–6，内置 268 条单词可查词条、6 篇范文附中文译文；道德与法治按 2026 统编版整理九上 10 课、九下 4 课，拆成 32 个知识点，一问一答；历史含世界史九上 21 课加九下 4 课。另带拼音查字，支持字号、字重调节和屏幕常亮。软件免费，无需激活码，不联网、不收集个人信息。\n\n**应用商店短描述（供填写用）**\n\n- 语文：23 篇必背古诗文、20 篇作文范文\n- 英语：Unit 1–6 单词检索、6 篇范文带译文\n- 道法：32 个知识点一问一答\n- 历史：25 课知识点梳理\n- 工具：拼音查字、字号字重可调、屏幕常亮",
+    "preview": [
+      "media/Vela_Virtual_Device-2026-12-02-23-41-30.png",
+      "media/Vela_Virtual_Device-2026-12-02-23-39-33.png",
+      "media/Vela_Virtual_Device-2026-12-02-23-39-41.png",
+      "media/Vela_Virtual_Device-2026-12-02-23-39-49.png",
+      "media/Vela_Virtual_Device-2026-12-02-23-39-55.png"
+    ],
+    "icon": "media/豆包 (12) (1).png",
+    "cover": "media/豆包 (11) (1).png",
+    "author": [
+      {
+        "name": "NanoShell",
+        "bindABAccount": true
+      },
+      {
+        "name": "宁升网络科技",
+        "bindABAccount": false
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "捐赠通道",
+      "url": "https://nsof.top/author/ningsheng",
+      "icon": "download"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.4.0",
+      "file_name": "downloads/考试辅助神器.rpk",
+      "versionCode": 5
+    },
+    "xmrw5xring": {
+      "version": "1.4.0",
+      "file_name": "downloads/考试辅助神器.rpk",
+      "versionCode": 5
+    },
+    "xmrw6": {
+      "version": "1.4.0",
+      "file_name": "downloads/考试辅助神器.rpk",
+      "versionCode": 5
+    },
+    "xmb10": {
+      "version": "1.4.0",
+      "file_name": "downloads/考试辅助神器.rpk",
+      "versionCode": 5
+    },
+    "xmb10nfc": {
+      "version": "1.4.0",
+      "file_name": "downloads/考试辅助神器.rpk",
+      "versionCode": 5
+    },
+    "xmb10p": {
+      "version": "1.4.0",
+      "file_name": "downloads/考试辅助神器.rpk",
+      "versionCode": 5
+    },
+    "xmb11": {
+      "version": "1.4.0",
+      "file_name": "downloads/考试辅助神器.rpk",
+      "versionCode": 5
+    },
+    "xmb11nfc": {
+      "version": "1.4.0",
+      "file_name": "downloads/考试辅助神器.rpk",
+      "versionCode": 5
+    },
+    "xmb9": {
+      "version": "1.4.0",
+      "file_name": "downloads/考试辅助神器.rpk",
+      "versionCode": 5
+    },
+    "xmb9p": {
+      "version": "1.4.0",
+      "file_name": "downloads/考试辅助神器.rpk",
+      "versionCode": 5
+    },
+    "xmws4": {
+      "version": "1.4.0",
+      "file_name": "downloads/考试辅助神器.rpk",
+      "versionCode": 5
+    },
+    "xmws4xring": {
+      "version": "1.4.0",
+      "file_name": "downloads/考试辅助神器.rpk",
+      "versionCode": 5
+    }
+  },
+  "ext": {}
+}
